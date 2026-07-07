@@ -1,0 +1,22 @@
+{
+  "wheel_id": 118,
+  "slug": "rollerdoorsbrisbane-103",
+  "project": "roller-door-repairs-brisbane-buyer-tips-r-103",
+  "parent_t1_ref": "rollerdoorsbrisbane-001",
+  "node_role": "feeder",
+  "money_target": "rollerdoorsbrisbane.com.au",
+  "primary_kw": "roller door repairs brisbane buyer tips",
+  "intended_url": "https://roller-door-repairs-brisbane-buyer-tips-r-103.surge.sh/",
+  "links": [
+    {
+      "target_url": "https://roller-door-repairs-brisbane-r-150.pages.dev/",
+      "anchor": "roller door repairs brisbane",
+      "rel": "follow"
+    },
+    {
+      "target_url": "https://roller-door-repairs-brisbane-r-150.pages.dev/",
+      "anchor": "roller door repairs brisbane",
+      "rel": "follow"
+    }
+  ]
+}
