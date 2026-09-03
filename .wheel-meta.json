@@ -6,7 +6,7 @@
   "node_role": "feeder",
   "money_target": "rollerdoorsbrisbane.com.au",
   "primary_kw": "roller door repairs brisbane buyer tips",
-  "intended_url": "https://roller-door-repairs-brisbane-buyer-tips-r-103.surge.sh/",
+  "intended_url": "http://roller-door-repairs-brisbane-buyer-tips-r-103.s3-website-ap-southeast-2.amazonaws.com/index.html",
   "links": [
     {
       "target_url": "https://roller-door-repairs-brisbane-r-150.pages.dev/",
@@ -18,5 +18,6 @@
       "anchor": "roller door repairs brisbane",
       "rel": "follow"
     }
-  ]
+  ],
+  "structure": "wheel"
 }

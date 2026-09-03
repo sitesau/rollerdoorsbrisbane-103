@@ -12,4 +12,4 @@ Disallow: /
 User-agent: DotBot
 Disallow: /
 
-Sitemap: https://roller-door-repairs-brisbane-buyer-tips-r-103.surge.sh/sitemap.xml
+Sitemap: http://roller-door-repairs-brisbane-buyer-tips-r-103.s3-website-ap-southeast-2.amazonaws.com/sitemap.xml
